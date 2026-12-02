@@ -15,3 +15,4 @@ The solution provided only compares the starter and finished projects.
 MIT
 
 git add .
+git commit -m "Add initial Jenkinsfile"
