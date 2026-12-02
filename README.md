@@ -13,3 +13,5 @@ The solution provided only compares the starter and finished projects.
 ## License
 
 MIT
+
+git add .
