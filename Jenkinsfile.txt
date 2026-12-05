@@ -9,7 +9,7 @@ pipeline {
 
         stage('Build') {
             steps {
-                sh 'dotnet build --configuration ${CONFIGURATION} --no-restore'
+                sh 'dotnet build --no-restore'
             }
         }
 }
