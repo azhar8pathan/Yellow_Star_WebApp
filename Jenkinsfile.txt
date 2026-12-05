@@ -12,3 +12,5 @@ pipeline {
                 sh 'dotnet build --configuration ${CONFIGURATION} --no-restore'
             }
         }
+}
+}
